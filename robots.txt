@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://bright-linexxx-snowy.vercel.app/sitemap.xml
